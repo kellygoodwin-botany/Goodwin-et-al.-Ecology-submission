@@ -9,9 +9,9 @@ facilitation effects.
 
 ## Requirements
 - R (version 4.5.2 or later)
-- Packages: 'csv', 'tidyverse', 'dplyr', 'tidyr', 'vegan', 'betareg', 'pairwiseAdonis',
+- Packages: 'csv', 'tidyverse', 'dplyr', 'tidyr', 'remotes', 'vegan', 'betareg', 'pairwiseAdonis',
             'ggplot2', 'ggordiplots', 'ggrepel', 'patchwork',
-            'httr2', 'sf', 'png', 'terra', 'remotes'
+            'httr2', 'sf', 'png', 'terra'
 
 Install required packages:
 pairwiseAdonis should be installed from GitHub
@@ -23,7 +23,7 @@ remotes::install_github("pmartinezarbizu/pairwiseAdonis/pairwiseAdonis")
 1. Open the project in RStudio.
 2. Set your working directory.
 3. Inputs: "t_data" is the understory species data in long format where 'id' is the sampled tree,
-           "stem_data_total" is the data for each sampled tree, including DBH (diameter at breast height) and coordinates,
+           "stem_data_total" is the data for each sampled tree including DBH (diameter at breast height) and coordinates,
            "square" is the plot grid coordinates
 4. Outputs: 2 satellite images,
             Figure 2 (stem map of sampled trees with satellite imagery as background),
