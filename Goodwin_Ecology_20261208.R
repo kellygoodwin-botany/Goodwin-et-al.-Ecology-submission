@@ -17,10 +17,12 @@ library(csv)
 library(tidyverse)
 library(dplyr)
 library(tidyr)
+library(remotes)
 
 #stats
 library(vegan)
 library(betareg)
+remotes::install_github("pmartinezarbizu/pairwiseAdonis/pairwiseAdonis")
 library(pairwiseAdonis)
 
 #figures
